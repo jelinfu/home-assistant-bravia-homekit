@@ -81,7 +81,6 @@ def _install_stubs() -> None:
     const_mod.CONF_HOST = "host"
     const_mod.CONF_MAC = "mac"
     const_mod.CONF_PIN = "pin"
-    const_mod.ATTR_NUM_REPEATS = "num_repeats"
     sys.modules["homeassistant.const"] = const_mod
 
     # homeassistant.core
@@ -348,6 +347,7 @@ def _install_stubs() -> None:
     class RemoteEntity:
         pass
 
+    remote_mod.ATTR_NUM_REPEATS = "num_repeats"
     remote_mod.RemoteEntity = RemoteEntity
     sys.modules["homeassistant.components.remote"] = remote_mod
 
