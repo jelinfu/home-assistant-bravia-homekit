@@ -831,7 +831,12 @@ class BraviaHomeKitTests(unittest.IsolatedAsyncioTestCase):
 
         self.assertEqual(hacs["name"], "Bravia HomeKit")
         self.assertEqual(manifest["domain"], "bravia_homekit")
-        self.assertEqual(manifest["requirements"], ["pybravia==0.3.4"])
+        self.assertEqual(manifest["requirements"], ["pybravia==0.5.3"])
+
+        icon_bytes = (INTEGRATION_DIR / "brand" / "icon.png").read_bytes()
+        self.assertTrue(icon_bytes.startswith(b"\x89PNG\r\n\x1a\n"))
+        icon2x_bytes = (INTEGRATION_DIR / "brand" / "icon@2x.png").read_bytes()
+        self.assertTrue(icon2x_bytes.startswith(b"\x89PNG\r\n\x1a\n"))
 
         def _key_tree(obj: Any) -> Any:
             if isinstance(obj, dict):

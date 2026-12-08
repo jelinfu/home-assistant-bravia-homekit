@@ -12,7 +12,7 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/jelinfu/home-assistant-bravia-homekit/issues",
   "requirements": [
-    "pybravia==0.3.4"
+    "pybravia==0.5.3"
   ],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
