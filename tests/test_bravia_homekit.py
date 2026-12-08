@@ -831,7 +831,7 @@ class BraviaHomeKitTests(unittest.IsolatedAsyncioTestCase):
 
         self.assertEqual(hacs["name"], "Bravia HomeKit")
         self.assertEqual(manifest["domain"], "bravia_homekit")
-        self.assertEqual(manifest["requirements"], ["pybravia==0.5.3"])
+        self.assertEqual(manifest["requirements"], ["pybravia>=0.5.3"])
 
         icon_bytes = (INTEGRATION_DIR / "brand" / "icon.png").read_bytes()
         self.assertTrue(icon_bytes.startswith(b"\x89PNG\r\n\x1a\n"))
