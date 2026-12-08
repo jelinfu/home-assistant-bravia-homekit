@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "连接 Sony Bravia 电视",
+        "description": "请输入 Sony Bravia 电视的局域网 IP 地址，并选择认证方式。",
+        "data": {
+          "host": "电视 IP 地址",
+          "use_psk": "使用预共享密钥（PSK，推荐）"
+        }
+      },
+      "authorize_psk": {
+        "title": "预共享密钥（PSK）认证",
+        "description": "请输入在电视「设置 → 网络 → IP 控制」中设置的预共享密钥。",
+        "data": {
+          "psk": "预共享密钥（PSK）"
+        }
+      },
+      "authorize_pin": {
+        "title": "PIN 码配对",
+        "description": "请输入 Sony 电视屏幕上显示的 4 位配对 PIN 码。",
+        "data": {
+          "pin": "PIN 码"
+        }
+      },
+      "reauth_confirm": {
+        "title": "重新认证 Sony Bravia 电视",
+        "description": "请重新输入 Sony Bravia 电视的认证凭据。"
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接到电视，请确认电视已开机且网络可达。",
+      "invalid_auth": "预共享密钥（PSK）或 PIN 码无效。",
+      "unsupported_model": "当前 Sony 电视型号不受支持。",
+      "unknown": "发生未知错误。"
+    },
+    "abort": {
+      "already_configured": "该 Sony Bravia 电视已配置。",
+      "reauth_successful": "重新认证成功。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Bravia HomeKit 选项",
+        "description": "勾选需要暴露到 HomeKit 的外部输入源（HDMI / CEC）和电视应用，并设置音量输出目标与遥控器按键映射。修改输入源或应用后，请重载对应的 HomeKit Bridge 以刷新 Apple Home 列表。",
+        "data": {
+          "include_external_sources": "暴露的外部输入源（HDMI / CEC）",
+          "include_apps": "暴露的电视应用（Apps）",
+          "sound_output": "音量输出目标",
+          "info_key_command": "HomeKit 遥控器 'i' 键映射命令",
+          "scan_interval": "状态轮询间隔（秒）"
+        }
+      }
+    }
+  }
+}

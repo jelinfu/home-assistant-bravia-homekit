@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Sony Bravia TV",
+        "description": "Enter the IP address of your Sony Bravia TV and choose an authentication method.",
+        "data": {
+          "host": "TV IP Address",
+          "use_psk": "Use Pre-Shared Key (PSK, recommended)"
+        }
+      },
+      "authorize_psk": {
+        "title": "Pre-Shared Key (PSK)",
+        "description": "Enter the Pre-Shared Key configured under TV Settings -> Network -> IP Control.",
+        "data": {
+          "psk": "Pre-Shared Key (PSK)"
+        }
+      },
+      "authorize_pin": {
+        "title": "PIN Pairing",
+        "description": "Enter the 4-digit PIN displayed on your Sony TV screen.",
+        "data": {
+          "pin": "PIN Code"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate Sony Bravia TV",
+        "description": "Please re-enter your Sony Bravia TV credentials."
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the TV. Ensure the TV is powered on and reachable.",
+      "invalid_auth": "Invalid PSK or PIN.",
+      "unsupported_model": "This Sony TV model is not supported.",
+      "unknown": "Unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This Sony Bravia TV is already configured.",
+      "reauth_successful": "Re-authentication was successful."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Bravia HomeKit Options",
+        "description": "Select which HDMI/CEC inputs and TV apps to expose in HomeKit, and configure audio output and remote mapping. Reload the HomeKit Bridge after changing exposed sources.",
+        "data": {
+          "include_external_sources": "Exposed External Inputs (HDMI / CEC)",
+          "include_apps": "Exposed TV Apps",
+          "sound_output": "Audio Output Target",
+          "info_key_command": "HomeKit 'i' Button Command",
+          "scan_interval": "Polling Interval (seconds)"
+        }
+      }
+    }
+  }
+}
